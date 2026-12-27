@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.description = "Development-only Lookbook chrome theming with packaged assets and Rack middleware."
   spec.homepage = "https://github.com/menloparking/lookbook_theme"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.4", "< 4.1"
+  spec.required_ruby_version = ">= 3.4", "< 4.2"
   spec.files = Dir["lib/**/*.rb", "assets/*", "LICENSE", "README.md"]
   spec.metadata["source_code_uri"] = spec.homepage
   spec.metadata["rubygems_mfa_required"] = "true"

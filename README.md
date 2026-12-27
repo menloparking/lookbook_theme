@@ -79,8 +79,9 @@ loads.
 ## Boundaries
 
 - The compatibility boundary is Lookbook **2.3.15**, Rails **8.1**, and Ruby
-  **3.4 or 4.0**. The gem constrains these dependencies; other versions are not
-  claimed compatible. CI exercises both Ruby series against Rails 8.1.
+  **3.4, 4.0, or 4.1**. The gem constrains these dependencies; other versions
+  are not claimed compatible. CI exercises all three Ruby series against Rails
+  8.1.
 - Browser tests use Playwright Chromium. CSS requires `light-dark()` and
   `color-mix()` (Chromium 123+, Firefox 120+, Safari 17.5+). These are feature
   minimums, not a claim that Firefox or Safari have been tested.
